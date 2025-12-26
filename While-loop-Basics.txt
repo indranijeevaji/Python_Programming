@@ -1,0 +1,28 @@
+1.WAP to print 'Hello Python' for 5 times.
+2.WAP to print 'Hello', 'Good Morning' for 6 times.
+3.WAP to print 1-6 series of numbers.
+4.WAP to print 1-10 series of numbers in reverse order.
+5.WAP to print 5 multiplication table.
+6.WAP to print even numbers in the range of 7-20.
+7.WAP to print the odd numbers in the range of 7-20 in reverse order.
+8.WAP to print the numbers which are divisible by both 3 and 5 
+  in the range of 10-25 inclusive.
+9.WAP to print first 3 numbers in the range of 1-10.
+10.WAP to print last 3 numbers in the range of 5-15 in reverse order.
+11.WAP to print first 3 even numbers in the range of 1-10.
+12.WAP to print last 4 odd numbers in the range of 10-20 in reverse order.
+13.WAP to print uppercase alphabets from A-Z.
+14.WAP to print lowercase alphabets from a-z in reverse order.
+15.WAP to print sum of numbers in the range of 1-5.
+16.WAP to print product of numbers in the range of 1-5.
+17.WAP to print sum of first 4 odd numbers in the range of 10-25...(ans:56).
+18.WAP to print product of numbers which are divisible by both 2 and 5
+   in the range of 10-25.(ans:200).
+19.WAP to check the difference between product and sum of numbers in the range
+  of 1-5 is present between 100-120 inclusive. 
+20.WAP to count the numbers in the given range.
+21.WAP to count the even numbers in the given range.
+22.WAP to count even and odd numbers in the given range.
+23.WAP to print 3rd number in the range of 1-10.
+24.WAP to print 2nd even number in the range of 1-10.
+25.WAP to print the 2nd odd number in the range of 10-25 in reverse-order.
